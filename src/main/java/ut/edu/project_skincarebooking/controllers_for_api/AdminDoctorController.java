@@ -21,7 +21,7 @@ public class AdminDoctorController {
     private final UserRepository userRepo;
     private final ChuyenVienRepository chuyenVienRepo;
 
-    // Danh sách bác sĩ (chuyên viên)
+    // Danh sách bác sĩ
     @GetMapping
     public String list(Model model) {
         List<ChuyenVien> doctors = chuyenVienRepo.findAll();
